@@ -1,0 +1,8 @@
+body {
+  h1 {
+    @apply text-red-500;
+    span {
+      @apply text-blue-500;
+    }
+  }
+}

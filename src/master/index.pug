@@ -1,0 +1,16 @@
+include @/icons/index
+include @/components/index
+
+doctype html
+html(lang="en")
+  head
+    meta(charset="UTF-8")
+    meta(name="viewport", content="width=device-width, initial-scale=1.0")
+    link(rel="shortcut icon", href="@/images/favicon.ico", type="image/x-icon")
+    link(rel="stylesheet", href="@/master/index.css")
+    script(src="@/master/index.js" defer)
+    block head 
+    title= pageTitle || 'Home Page'
+  body 
+    main
+      block content
