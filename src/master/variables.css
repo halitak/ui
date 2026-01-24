@@ -1,0 +1,11 @@
+:root,
+[data-bs-theme='light'] {
+  --bs-body-color: #212529;
+  --bs-body-bg: #fff;
+  --bs-border-color-translucent: rgba(0, 0, 0, 0.175);
+  --bs-border-radius: 0.375rem;
+  --bs-border-width: 1px;
+  --bs-box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+  --bs-tertiary-bg: #2b3035;
+  --bs-tertiary-color: rgba(33, 37, 41, 0.5);
+}
